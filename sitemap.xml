@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://heibais1986.github.io/homepage</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://heibais1986.github.io/homepage/zh"/>
+    
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/about</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    
+    
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/services</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    
+    
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/contact</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    
+    
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/blog</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    
+    
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/zh</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    
+    <xhtml:link rel="alternate" hreflang="en" href="https://heibais1986.github.io/homepage"/>
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/zh/about</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    
+    
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/zh/services</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    
+    
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/zh/contact</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    
+    
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/zh/blog</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    
+    
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/undefined</loc>
+    <lastmod>2024-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/undefined</loc>
+    <lastmod>2024-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://heibais1986.github.io/homepage/undefined</loc>
+    <lastmod>2024-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://heibais1986.github.io/sitemap-index.xml
